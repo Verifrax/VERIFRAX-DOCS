@@ -1,0 +1,54 @@
+{
+  "schema": "verifrax.host-records.v1",
+  "rule": "Byte-identical copies of files of this repository, placed where the page can read them. Change the source, then copy again.",
+  "files": [
+    {
+      "path": "records/what-is-verifrax.md",
+      "source": "WHAT_IS_VERIFRAX.md",
+      "sha256": "110fc660299f8d9b4c8fe4f5ac8a76304cf3a20bc19562df7775b5d566b7b999",
+      "bytes": 225
+    },
+    {
+      "path": "records/how-verification-works.md",
+      "source": "HOW_VERIFICATION_WORKS.md",
+      "sha256": "6cbc7ca3a97686eb60e2bf6f784abe8aa1836d43f439d24d7002498da64502ce",
+      "bytes": 161
+    },
+    {
+      "path": "records/trust-model.md",
+      "source": "TRUST_MODEL.md",
+      "sha256": "2750b7e9ad6c8185e88f0f773ec1d1fb85a86108c017f484f559278596db20b5",
+      "bytes": 151
+    },
+    {
+      "path": "records/why-not-blockchain.md",
+      "source": "WHY_NOT_BLOCKCHAIN.md",
+      "sha256": "eb79adc5b94c8649a845886f7cc4d3506124b00763da57d11d22247f2ddb13fe",
+      "bytes": 165
+    },
+    {
+      "path": "records/faq.md",
+      "source": "FAQ.md",
+      "sha256": "4b46d0b884772e56fd74cb4aa6137e93d96475dda74d73d0d055dc40793870ea",
+      "bytes": 108
+    },
+    {
+      "path": "records/index.md",
+      "source": "docs/index.md",
+      "sha256": "d26ebe738a65ed16c9b40908efe6b0781dc15cf4421fe4a406c4c00dc6e7a290",
+      "bytes": 1126
+    },
+    {
+      "path": "records/governance.md",
+      "source": "GOVERNANCE.md",
+      "sha256": "62cf022e866d2e545d867069a152915d58c6e2822f960e238b2d9a9b2331c961",
+      "bytes": 3270
+    },
+    {
+      "path": "records/security.md",
+      "source": "SECURITY.md",
+      "sha256": "becef403d8d765e01fb30fb91ca3dbb54346a550eb179fc916adb63feb7afdf5",
+      "bytes": 3631
+    }
+  ]
+}
