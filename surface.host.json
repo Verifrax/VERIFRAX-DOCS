@@ -5,6 +5,11 @@
   "role": "docs",
   "title": "VERIFRAX Docs",
   "description": "Documentation surface for the VERIFRAX public perimeter. This surface publishes documentation only. It does not execute runtime, issue authority, publish proof, or accept intake.",
+  "entry": {
+    "headline": "How VERIFRAX works, in plain documents.",
+    "promise": "Read what a proof is, how verification works and what it does not prove. Every document is searchable here and links to its source.",
+    "audience": "For builders and auditors who want to understand it before they rely on it."
+  },
   "deployMode": "static-root",
   "adjacentHosts": {
     "Root": "https://www.verifrax.net",
